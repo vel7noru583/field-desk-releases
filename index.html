@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="ja">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>FIELD DESK | Windows用PDF・画像編集ソフト</title>
+<style>
+  :root{color-scheme:light;--ink:#152b2c;--muted:#4b6264;--line:#cfdadb;--accent:#116259}
+  *{box-sizing:border-box}
+  body{margin:0;background:#f5f8f8;color:var(--ink);font:1rem/1.75 system-ui,"Yu Gothic UI",sans-serif}
+  main,footer{width:min(100% - 2.5rem,52rem);margin-inline:auto}
+  header{border-top:.32rem solid var(--accent);padding:clamp(3rem,10vw,7rem) 0 clamp(2rem,6vw,3.5rem);margin-top:2rem}
+  .platform{color:var(--accent);font-weight:650}
+  h1{font-size:clamp(2.8rem,10vw,6rem);line-height:1.05;letter-spacing:-.045em;margin:.25rem 0 1rem}
+  h2{font-size:1.25rem;line-height:1.45;margin:0 0 .45rem}
+  p{margin:.25rem 0}
+  .summary{font-size:clamp(1.1rem,3vw,1.35rem);max-width:32rem}
+  .download{border:1px solid var(--line);background:white;border-radius:.65rem;padding:clamp(1rem,4vw,1.65rem)}
+  .download p,.features p,footer{color:var(--muted)}
+  .download a{display:inline-block;margin-top:.45rem;color:var(--accent);font-weight:650;text-underline-offset:.2em}
+  .features{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;padding:2.25rem 0}
+  .features section{border-top:1px solid var(--line);padding-top:1rem}
+  footer{border-top:1px solid var(--line);padding:1rem 0 2.5rem}
+  @media(max-width:35rem){.features{grid-template-columns:1fr;gap:1rem}header{margin-top:1.25rem}}
+</style>
+<main>
+  <header>
+    <p class="platform">Windows用の無料ソフト</p>
+    <h1>FIELD DESK</h1>
+    <p class="summary">PDFのページを整理し、図面や画像に手書きや注釈を加えられる、個人開発のソフトです。</p>
+  </header>
+  <section class="download" aria-labelledby="download-title">
+    <h2 id="download-title">ダウンロード</h2>
+    <p><a href="https://github.com/tr041/field-desk-releases/releases/latest">最新版をダウンロード（GitHub Releases）</a></p>
+  </section>
+  <div class="features">
+    <section>
+      <h2>PDFを整理する</h2>
+      <p>ページを並べ替えたり、図面に手書き・文字・スタンプで注釈を加えたりできます。</p>
+    </section>
+    <section>
+      <h2>画像に書き込む</h2>
+      <p>画像ファイルやクリップボードの画像を開き、編集した結果をコピーするか、PNGで保存できます。</p>
+    </section>
+  </div>
+</main>
+<footer><p>FIELD DESK</p></footer>
+</html>
